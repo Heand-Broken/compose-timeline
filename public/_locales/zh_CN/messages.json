@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "拾历 Compose — 多网页事件汇编成时间线文档"
+  },
+  "extDesc": {
+    "message": "从多个网页采集带日期的事件，本地汇编成按年月分组、每条附来源编号的时间线文档。日期不明就明确标出，不猜测。无账号、不上传。"
+  },
+  "actionTitle": {
+    "message": "打开拾历 Compose"
+  },
+  "cmdOpen": {
+    "message": "打开拾历 Compose 侧边栏"
+  }
+}

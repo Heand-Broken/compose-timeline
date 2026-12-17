@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Compose Timeline — web pages to a timeline document"
+  },
+  "extDesc": {
+    "message": "Collect dated events from several web pages and assemble a local timeline document grouped by month, with numbered sources. Unknown dates are marked, never guessed. No account, no uploads."
+  },
+  "actionTitle": {
+    "message": "Open Compose Timeline"
+  },
+  "cmdOpen": {
+    "message": "Open the Compose Timeline side panel"
+  }
+}
